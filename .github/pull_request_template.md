@@ -1,3 +1,6 @@
+## Story
+<!-- docs/stories/NNN-name/story.md, if any -->
+
 ## What
 <!-- One or two sentences: what this PR changes. -->
 
@@ -12,6 +15,12 @@
 ## Testing
 - [ ] `bundle exec rspec` passes locally
 - [ ] Specs added or updated where relevant
+
+## Not verified / risks
+<!-- What you could not check, and why. -->
+
+## Review notes
+<!-- Issues found during review, including in AI-assisted code, and how they were resolved. -->
 
 ## Screenshots
 <!-- API changes: a sample request/response. Otherwise: "N/A". -->
