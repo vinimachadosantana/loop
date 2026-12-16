@@ -25,6 +25,15 @@ RSpec.describe "Api::V1::Organizations", type: :request do
 
       expect(json_body.map { |o| o["id"] }).to eq([ mine.id ])
     end
+
+    it "serializes each organisation as exactly id, name and slug" do
+      mine = create(:organization)
+      create(:membership, user: user, organization: mine)
+
+      get "/api/v1/organizations", headers: auth_headers_for(user)
+
+      expect(json_body).to eq([ { "id" => mine.id, "name" => mine.name, "slug" => mine.slug } ])
+    end
   end
 
   describe "cross-tenant access" do
