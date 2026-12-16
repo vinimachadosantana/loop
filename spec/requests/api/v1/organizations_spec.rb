@@ -26,7 +26,7 @@ RSpec.describe "Api::V1::Organizations", type: :request do
       expect(json_body.map { |o| o["id"] }).to eq([ mine.id ])
     end
 
-    it "serializes each organisation as exactly id, name and slug" do
+    it "serializes each organization as exactly id, name and slug" do
       mine = create(:organization)
       create(:membership, user: user, organization: mine)
 
